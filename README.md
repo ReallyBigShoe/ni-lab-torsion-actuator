@@ -4,7 +4,7 @@ This firmware drives sinusoidal servo motion, reads a potentiometer on the outpu
 
 ## Instrument background
 
-The instrument is designed for freezing experiments. In a mechanical revision, the fixed end of the load cell was moved from the stationary frame to the freely rotating inner assembly. Observed readings then stayed stable as the adjustable head height changed. This was a bench observation, not a calibration or accuracy validation, and the revision is separate from this firmware.
+The instrument is designed for freezing experiments. In a mechanical revision, the fixed end of the load cell was moved from the surrounding bracket frame to a supported arm on a stationary carrier. The gear and shaft rotate inside this carrier. A short side extension hugs the instrument wall to keep the carrier from spinning, which gives the rotation sensor mounted within it a stationary reference. Observed readings then stayed stable as the adjustable head height changed. This was a bench observation, not a calibration or accuracy validation, and the revision is separate from this firmware.
 
 ## Hardware and dependencies
 
